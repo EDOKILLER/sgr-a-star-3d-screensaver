@@ -1,0 +1,43 @@
+Sgr A* in 3D - salvaschermo per Windows - versione 1.0 (26/11/2026)
+(c) 2026 Edoardo Battistel - licenza BSD 3-Clause
+
+Salvaschermo di Windows con la scena di «Sgr A* in 3D»: il buco nero al centro della Via
+Lattea con il gas caldo che gli gira intorno, le 39 stelle S sulle orbite vere (Gillessen et
+al. 2017) con i nomi, e una camera che gira piano attorno a Sgr A* e va avanti e indietro
+tra il gas (5 UA) e le orbite delle stelle (6500 UA). Tutto in scala vera. Funziona senza
+Internet.
+
+Installazione (Windows 10/11, senza permessi di amministratore e senza installare niente)
+  1. Scaricare la repository da GitHub (Code -> Download ZIP) ed estrarla.
+  2. Doppio clic su installa.bat (se Windows avvisa «PC protetto»: «Ulteriori informazioni»
+     -> «Esegui comunque»). Lo script:
+       - compila salvaschermo.cs con il compilatore C# che c'è già in Windows (.NET Framework 4);
+       - mette SgrA3D.scr e le pagine in %LOCALAPPDATA%\SgrA3DSalvaschermo;
+       - lo sceglie come salvaschermo dell'utente, dopo 5 minuti;
+       - apre la finestra «Impostazioni screen saver» di Windows.
+  3. In quella finestra: «Anteprima» per provarlo (si chiude muovendo il mouse), minuti in
+     «Attendi», poi OK.
+
+  prova.bat        mostra subito il salvaschermo e poi il registro
+  disinstalla.bat  lo toglie
+  Registro: %LOCALAPPDATA%\SgrA3DSalvaschermo\salvaschermo.log (apertura, chiusura e motivo)
+
+Come funziona
+  Windows avvia SgrA3D.scr con /s dopo i minuti scelti. Il programma apre la pagina
+  sgr_a_salvaschermo.html in Microsoft Edge (o Google Chrome) in modalità «kiosk» a schermo
+  intero, con un profilo separato (cartella profilo-browser: non tocca le finestre di Edge già
+  aperte). Ogni 0,2 s chiede a Windows l'ora dell'ultimo input (GetLastInputInfo, solo mouse e
+  tastiera veri): al primo movimento chiude Edge e esce. Nei primi 3 secondi l'input non si
+  guarda, mentre Edge compare. Se in Windows è attivo «Al ripristino, visualizza la schermata
+  di accesso», dopo il salvaschermo Windows chiede il PIN come al solito.
+
+Sfondo animato
+  Con Lively Wallpaper (gratuito, open source, Microsoft Store o GitHub): trascinare dentro
+  Lively la pagina %LOCALAPPDATA%\SgrA3DSalvaschermo\sgr_a_sfondo.html.
+
+Limiti
+  - La scena va solo sullo schermo principale.
+  - Il riquadro piccolo di anteprima nella finestra delle impostazioni resta vuoto.
+
+Su Ubuntu il salvaschermo fa parte del programma Sgr A* in 3D (BucoNero3D --salvaschermo):
+https://github.com/EDOKILLER/sgr-a-star-3d

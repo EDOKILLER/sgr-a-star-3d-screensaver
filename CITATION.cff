@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below, and credit the data providers listed in README.md."
+title: "Sgr A* in 3D - Windows screensaver: the black hole at the centre of the Milky Way and its S stars"
+authors:
+  - family-names: Battistel
+    given-names: Edoardo
+version: "1.0"
+date-released: 2026-11-26
+license: BSD-3-Clause
+repository-code: "https://github.com/EDOKILLER/sgr-a-star-3d-screensaver"
+keywords:
+  - Sgr A*
+  - screensaver
+  - Windows
+  - black hole
+  - S stars
+  - visualisation
