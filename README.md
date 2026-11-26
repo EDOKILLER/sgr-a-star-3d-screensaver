@@ -27,7 +27,7 @@ A Windows screensaver built from the scene of [Sgr A* in 3D](https://github.com/
 
 ### Animated wallpaper
 
-Install Lively Wallpaper (Microsoft Store or GitHub), then drag `%LOCALAPPDATA%\SgrA3DSalvaschermo\sgr_a_sfondo.html` into Lively.
+Install Lively Wallpaper from its GitHub releases page (https://github.com/rocksdanister/lively/releases; the Microsoft Store listing may switch to a subscription after a 7-day trial), then drag `%LOCALAPPDATA%\SgrA3DSalvaschermo\sgr_a_sfondo.html` into Lively.
 
 ### Limits
 

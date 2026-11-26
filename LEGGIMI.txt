@@ -32,7 +32,9 @@ Come funziona
   di accesso», dopo il salvaschermo Windows chiede il PIN come al solito.
 
 Sfondo animato
-  Con Lively Wallpaper (gratuito, open source, Microsoft Store o GitHub): trascinare dentro
+  Con Lively Wallpaper (gratuito, open source: scaricarlo da
+  https://github.com/rocksdanister/lively/releases; quello del Microsoft Store
+  diventa in abbonamento dopo 7 giorni): trascinare dentro
   Lively la pagina %LOCALAPPDATA%\SgrA3DSalvaschermo\sgr_a_sfondo.html.
 
 Limiti
