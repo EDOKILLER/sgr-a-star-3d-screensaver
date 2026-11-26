@@ -15,7 +15,7 @@ A Windows screensaver built from the scene of [Sgr A* in 3D](https://github.com/
 
 > **Language note.** Messages and the guide [`LEGGIMI.txt`](LEGGIMI.txt) are in **Italian**; code comments are in Italian.
 
-**Version:** 1.0 (2026-11-26). **Status:** Beta: written and checked on Linux (page tested in Chromium); to be tested on Windows 11. For Ubuntu (GNOME) the screensaver is part of [sgr-a-star-3d](https://github.com/EDOKILLER/sgr-a-star-3d) (`BucoNero3D --salvaschermo`).
+**Version:** 1.0 (2026-11-26). **Status:** working: tested on Windows 11 on 2026-11-26 (screensaver starts after 5 minutes of inactivity and closes on mouse or keyboard input; animated wallpaper works in Lively Wallpaper). For Ubuntu (GNOME) the screensaver is part of [sgr-a-star-3d](https://github.com/EDOKILLER/sgr-a-star-3d) (`BucoNero3D --salvaschermo`).
 
 ## Quick start (Windows 10/11)
 
